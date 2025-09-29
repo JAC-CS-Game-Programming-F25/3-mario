@@ -1,18 +1,12 @@
 // PlayerConfig object to hold our adjustable values
 export const PlayerConfig = {
 	maxSpeed: 300,
-
 	acceleration: 5,
 	deceleration: 0.9,
 	jumpPower: -500,
 	gravity: 1000,
 	maxFallSpeed: 2000,
-	maxCoyoteTime: 0.1,
-	maxJumpBuffer: 0.1,
-	doubleJumpEnabled: false,
 	skidThreshold: 100,
-	slideFriction: 0.95,
-	bounceVelocity: -200, // Upward velocity when bouncing off an enemy
 };
 
 // Function to update PlayerConfig based on slider values

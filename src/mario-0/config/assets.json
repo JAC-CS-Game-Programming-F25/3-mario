@@ -3,7 +3,7 @@
 		{
 			"name": "tiles",
 			"path": "./assets/images/tiles.png",
-			"width": 144,
+			"width": 80,
 			"height": 48
 		}
 	],
